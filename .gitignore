@@ -1,0 +1,8 @@
+auth_token
+last_ls.txt
+frpc.toml
+frpc-agy-win.toml
+*.pem
+*.cnf
+*.log
+frpc.exe

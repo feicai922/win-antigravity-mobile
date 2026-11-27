@@ -1,0 +1,14 @@
+serverAddr = "<你的公网FRP服务器IP>"
+serverPort = 7000
+auth.method = "token"
+auth.token = "<FRP连接Token>"
+loginFailExit = false
+
+[[proxies]]
+name = "agy-win"
+type = "tcp"
+localIP = "127.0.0.1"
+localPort = 8790
+remotePort = 3802
+transport.useEncryption = true
+transport.useCompression = true
