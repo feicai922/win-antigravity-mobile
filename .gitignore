@@ -1,7 +1,7 @@
-auth_token
+web-poc/.mobile-web/
 last_ls.txt
 frpc.toml
-frpc-agy-win.toml
+frpc/
 *.pem
 *.cnf
 *.log
